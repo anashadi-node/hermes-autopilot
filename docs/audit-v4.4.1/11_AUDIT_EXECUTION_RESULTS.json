@@ -1,0 +1,58 @@
+{
+  "audit_name": "GA441 structural + synthetic model double audit",
+  "audit_date": "2026-11-26",
+  "result": "PASS_DOCUMENT_AND_SYNTHETIC_MODEL_ONLY",
+  "checks": {
+    "original_zip_crc": "PASS",
+    "original_zip_members": 5,
+    "original_document_issues_confirmed": "PASS",
+    "defined_requirement_ids": 20,
+    "acceptance_cases": 42,
+    "test_ids_unique": "PASS",
+    "all_test_requirement_refs_resolve": "PASS",
+    "all_tests_not_run": "PASS",
+    "proposal_schema_valid": "PASS",
+    "proposal_example_valid": "PASS",
+    "negative_schema_mutations_rejected": 9,
+    "synthetic_policy_unit_tests_passed": 39,
+    "runtime_hermes": "NOT_RUN",
+    "v42_exact_compatibility": "NOT_RUN",
+    "human_independent_security_assurance": "NOT_RUN",
+    "global_activation": "BLOCKED"
+  },
+  "schema_mutations": [
+    "approve-in-template",
+    "wildcard-path",
+    "cross-directory-path",
+    "external-egress",
+    "enable-provider",
+    "broad-parallel-writers",
+    "hidden-field",
+    "missing-mandate",
+    "unauthorized-action"
+  ],
+  "original_v44_sha256": "be15d7fd573ed4e7f57f2a092ab2abdeaac94ac1c5d9a17ed4f8a0147393c99e",
+  "artifacts_sha256": {
+    "04_DELEGATION_PROPOSAL_SCHEMA.json": "772ec5d7370622dbc7266796d2aff196b3418c94dfaaf8b56fc1db7542c78b7b",
+    "05_ACCEPTANCE_MATRIX_V441.csv": "d4771fd7e088770079b0ce2d9b85468011a6e42a7909504dde642eed9e6cb6c4",
+    "00_README_FIRST.md": "98bc25ac9b38c0974ac33c81cccded397a73a011364b9bb3ff244bdface9760f",
+    "14_SOURCE_V4_4_ORIGINAL.zip": "be15d7fd573ed4e7f57f2a092ab2abdeaac94ac1c5d9a17ed4f8a0147393c99e",
+    "12_CONTROLLED_CANARY_AND_ROLLBACK.md": "8d33c1d84f8d65794fbd321d6d303b7d3dcbe8ca26a42d72b06e2c668422ba3a",
+    "08_TEST_SYNTHETIC_POLICY.py": "90d4468a155445dcc7f58bc4eca0a89540f614658db8597a49ec0d86e73d6466",
+    "02_ENTERPRISE_AUTONOMY_SPEC_V4_4_1.md": "f6235000ddc1676419c0abcdbc39350187d5181cadcb215af89fdc64bf6a5470",
+    "01_INDEPENDENT_DOUBLE_AUDIT_REPORT.md": "4fae511f4d1979bc55f4d7db115d83e72990dd4f194ef61e1bb09f725e47bb38",
+    "13_CHANGELOG.md": "474de7322e6a5d25735ac063812fce0d2ed711f9b7ed72a2b71869ac56d1824d",
+    "06_HERMES_GA441_0_READ_ONLY_AUDIT_PROMPT.md": "2fb969fb3de114bc2627820a00d0503efc74b6346bbb23adffc3ec7c20d995a1",
+    "03_DELEGATION_PROPOSAL_TEMPLATE.json": "abb7d4138e5c620cc4cb75696d619554541e222e6f65fe6f6417db17fbbc582f",
+    "07_SYNTHETIC_POLICY_REFERENCE.py": "28b9dc2eb9d6cae5b0367e583dcf58d424c60522d366382e6493098ad680a32b",
+    "generate_matrix.py": "3c7232778c9f2b058804a6856d52567a7db0841019b620c3eb94df6e5d0faa36"
+  },
+  "limitations": [
+    "No Hermes runtime or host accessed",
+    "No actual project code changed",
+    "No cryptographic Owner-trust verified",
+    "No OS sandbox isolation verified",
+    "No independent human audit",
+    "No deploy or production operations performed"
+  ]
+}

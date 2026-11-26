@@ -1,0 +1,18 @@
+{
+  "artifact": "GA44 proposal",
+  "audit_date": "2026-11-26",
+  "scope": "file structure/unique test IDs and explicit not-run only",
+  "checks": {
+    "unique_test_ids": true,
+    "test_count": 24,
+    "all_runtime_test_statuses_not_run": true,
+    "design_doc_present": true,
+    "hermes_prompt_present": true
+  },
+  "result": "PASS_DOCUMENT",
+  "runtime_status": "NOT_RUN",
+  "global_activation_status": "NOT_AUTHORIZED",
+  "source_v42_exact_diff": "NOT_RUN",
+  "independent_external_audit": "NOT_RUN",
+  "limitations": "No live Hermes/host access. No actual configuration or integration tests run."
+}

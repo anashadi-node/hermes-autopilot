@@ -1,0 +1,10 @@
+# Secrets and local state — never commit
+.env
+.env.*
+*.env
+*.pem
+*.key
+secrets/
+__pycache__/
+*.pyc
+.DS_Store

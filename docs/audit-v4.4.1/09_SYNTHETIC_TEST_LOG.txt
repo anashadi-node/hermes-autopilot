@@ -1,0 +1,44 @@
+test_blank_key_denied (__main__.ModelPolicyTests.test_blank_key_denied) ... ok
+test_critical_actions_denied (__main__.ModelPolicyTests.test_critical_actions_denied) ... ok
+test_critical_overrides_allowed_list (__main__.ModelPolicyTests.test_critical_overrides_allowed_list) ... ok
+test_egress_denied (__main__.ModelPolicyTests.test_egress_denied) ... ok
+test_expired_refuses (__main__.ModelPolicyTests.test_expired_refuses) ... ok
+test_external_spend_denied (__main__.ModelPolicyTests.test_external_spend_denied) ... ok
+test_fencing_required (__main__.ModelPolicyTests.test_fencing_required) ... ok
+test_infinite_spend_denied (__main__.ModelPolicyTests.test_infinite_spend_denied) ... ok
+test_local_test_nonmutating_allowed_only_with_key (__main__.ModelPolicyTests.test_local_test_nonmutating_allowed_only_with_key) ... ok
+test_missing_data_class_denied (__main__.ModelPolicyTests.test_missing_data_class_denied) ... ok
+test_missing_effect_state_denied (__main__.ModelPolicyTests.test_missing_effect_state_denied) ... ok
+test_missing_expiry_refuses (__main__.ModelPolicyTests.test_missing_expiry_refuses) ... ok
+test_missing_key_denied (__main__.ModelPolicyTests.test_missing_key_denied) ... ok
+test_missing_spend_amount_denied (__main__.ModelPolicyTests.test_missing_spend_amount_denied) ... ok
+test_nan_spend_denied (__main__.ModelPolicyTests.test_nan_spend_denied) ... ok
+test_native_denial_preserved (__main__.ModelPolicyTests.test_native_denial_preserved) ... ok
+test_no_grant_when_native_allows_still_denied (__main__.ModelPolicyTests.test_no_grant_when_native_allows_still_denied) ... ok
+test_not_granted_action_denied (__main__.ModelPolicyTests.test_not_granted_action_denied) ... ok
+test_partial_effect_denied (__main__.ModelPolicyTests.test_partial_effect_denied) ... ok
+test_path_outside_refuses (__main__.ModelPolicyTests.test_path_outside_refuses) ... ok
+test_proposed_grant_refuses (__main__.ModelPolicyTests.test_proposed_grant_refuses) ... ok
+test_recheck_path_required (__main__.ModelPolicyTests.test_recheck_path_required) ... ok
+test_replay_same_payload_safe (__main__.ModelPolicyTests.test_replay_same_payload_safe) ... ok
+test_restricted_data_denied (__main__.ModelPolicyTests.test_restricted_data_denied) ... ok
+test_revoked_refuses (__main__.ModelPolicyTests.test_revoked_refuses) ... ok
+test_same_task_changed_payload_rejected (__main__.ModelPolicyTests.test_same_task_changed_payload_rejected) ... ok
+test_sandbox_required (__main__.ModelPolicyTests.test_sandbox_required) ... ok
+test_secret_data_denied (__main__.ModelPolicyTests.test_secret_data_denied) ... ok
+test_single_writer_required (__main__.ModelPolicyTests.test_single_writer_required) ... ok
+test_stale_epoch_denied (__main__.ModelPolicyTests.test_stale_epoch_denied) ... ok
+test_unknown_action_denied (__main__.ModelPolicyTests.test_unknown_action_denied) ... ok
+test_unknown_effect_denied (__main__.ModelPolicyTests.test_unknown_effect_denied) ... ok
+test_untrusted_owner_refuses (__main__.ModelPolicyTests.test_untrusted_owner_refuses) ... ok
+test_valid_fixture_allows_only_approved_local_mutation (__main__.ModelPolicyTests.test_valid_fixture_allows_only_approved_local_mutation) ... ok
+test_wrong_branch_refuses (__main__.ModelPolicyTests.test_wrong_branch_refuses) ... ok
+test_wrong_grant_digest_refuses (__main__.ModelPolicyTests.test_wrong_grant_digest_refuses) ... ok
+test_wrong_project_refuses (__main__.ModelPolicyTests.test_wrong_project_refuses) ... ok
+test_wrong_repo_refuses (__main__.ModelPolicyTests.test_wrong_repo_refuses) ... ok
+test_wrong_revision_refuses (__main__.ModelPolicyTests.test_wrong_revision_refuses) ... ok
+
+----------------------------------------------------------------------
+Ran 39 tests in 0.001s
+
+OK
